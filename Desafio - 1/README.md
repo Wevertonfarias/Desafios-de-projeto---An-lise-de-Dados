@@ -12,9 +12,6 @@ Refinar o modelo apresentado, acrescentando os seguintes pontos:
 - **Pagamento** – Permitir o cadastro de mais de uma forma de pagamento para cada pedido.  
 - **Entrega** – Incluir status e código de rastreio** para monitoramento das encomendas.
 
-### 🗂 Estrutura do Repositório
-
-
 ### 📊 Modelo Conceitual
 Abaixo está o diagrama conceitual refinado:
 
@@ -27,7 +24,7 @@ Abaixo está o diagrama conceitual refinado:
 ![Modelo Conceitual do E-commerce](E-commerce.png)
 
 
-### 🛠️ Tecnologias 
+### 🛠️ Tecnologia
 ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
 
 ### 👤 Autor
